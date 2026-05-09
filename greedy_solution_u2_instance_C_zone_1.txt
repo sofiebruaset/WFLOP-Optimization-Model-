@@ -1,0 +1,79 @@
+Instance: C
+Zone: 1
+Target q: 30
+Selected turbines: 30
+Objective value: 276.82268918302
+PDSP upper bound U1: 285.38220148753004
+PDSP upper bound U2: 285.38220148753004
+U2 iterations used: 200
+U2 best iteration: 1
+Cable upper bound: 5.4342247804816e7
+Initial lower bound L1: 2.2376219684336e7
+
+Gap U1 - z: 8.559512304510065
+Gap U2 - z: 8.559512304510065
+Improvement U1 - U2: 0.0
+
+Local indices within zone:
+1
+30
+57
+110
+209
+304
+547
+594
+803
+980
+1064
+1244
+1464
+1540
+1645
+1759
+1983
+2099
+2603
+3222
+3620
+3925
+4044
+4269
+4322
+4415
+4562
+4642
+4683
+4717
+
+Global indices in full instance:
+1
+30
+57
+110
+209
+304
+547
+594
+803
+980
+1064
+1244
+1464
+1540
+1645
+1759
+1983
+2099
+2603
+3222
+3620
+3925
+4044
+4269
+4322
+4415
+4562
+4642
+4683
+4717

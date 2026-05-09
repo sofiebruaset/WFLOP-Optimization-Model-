@@ -1,0 +1,44 @@
+Instance: C
+Zone: 2
+Target q: 15
+Selected turbines: 15
+Objective value: 140.84818253425004
+PDSP upper bound U1: 142.85893416727
+Cable upper bound: 2.5221081613360003e7
+Initial lower bound L1: 1.038515125256e7
+
+Gap U1 - z: 2.0107516330199644
+
+Local indices within zone:
+1
+124
+160
+304
+390
+850
+972
+987
+1601
+1649
+2023
+2089
+2223
+2343
+2366
+
+Global indices in full instance:
+4725
+4848
+4884
+5028
+5114
+5574
+5696
+5711
+6325
+6373
+6747
+6813
+6947
+7067
+7090
